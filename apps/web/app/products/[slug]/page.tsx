@@ -7,7 +7,7 @@ import { useCart } from "../../components/cart/CartProvider";
 import Image from "next/image";
 import { Button } from "@/components/ui/button";
 import { Card, CardContent } from "@/components/ui/card";
-import { trackProductView, trackAddToCart } from "../lib/analytics/";
+import { trackProductView, trackAddToCart } from "../../lib/analytics";
 
 interface ProductPageProps {
   params: Promise<{ slug: string }>;
